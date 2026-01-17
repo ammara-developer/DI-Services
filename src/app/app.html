@@ -1,0 +1,20 @@
+ <h1>Assignment</h1>
+ <h3>Dependency Injection Example</h3>
+ <h2>My To-Do List</h2>
+<div class="todo-container">
+  <h2>Tasks</h2>
+
+  <div class="input-group">
+    <input 
+      [(ngModel)]="newItem" 
+      placeholder="What needs to be done?" 
+      (keyup.enter)="addItem()">
+    <button (click)="addItem()">Add</button>
+  </div>
+
+  <ul>
+    <li *ngFor="let item of items">
+      {{ item }}
+    </li>
+  </ul>
+</div>
